@@ -849,14 +849,16 @@ a {
 .school-mark {
   width: 68px;
   height: 68px;
-  display: grid;
-  place-items: center;
   margin: 38px 0 24px;
-  border: 1px solid var(--lime);
   border-radius: 50%;
-  color: var(--lime);
-  font-family: Georgia, serif;
-  font-size: 20px;
+  overflow: hidden;
+}
+
+.school-mark img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
 }
 
 .education-card h3 {
@@ -1238,9 +1240,7 @@ body {
 }
 
 .school-mark {
-  color: var(--lime);
-  border-color: var(--lime);
-  box-shadow: inset 0 0 18px rgba(0, 229, 255, 0.08), 0 0 18px rgba(0, 229, 255, 0.1);
+  box-shadow: 0 0 18px rgba(0, 229, 255, 0.1);
 }
 
 .education-card .section-kicker,
