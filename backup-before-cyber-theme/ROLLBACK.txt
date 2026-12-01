@@ -1,0 +1,6 @@
+Original website snapshot
+=========================
+Saved before the electric cyber theme was applied.
+
+Restore files with:
+Copy-Item index.html, styles.css, script.js from this folder back to the website root.
